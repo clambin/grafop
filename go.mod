@@ -6,7 +6,7 @@ require (
 	codeberg.org/clambin/go-common/set v0.6.0
 	github.com/alecthomas/kong v1.17.0
 	github.com/alecthomas/kong-yaml v0.2.0
-	github.com/go-openapi/strfmt v0.28.0
+	github.com/go-openapi/strfmt v0.28.1
 	github.com/gosimple/slug v1.15.0
 	github.com/grafana/grafana-openapi-client-go v0.0.0-20261218130331-7b8a66d1106c
 	github.com/grafana/grafana-operator/v5 v5.26.0
